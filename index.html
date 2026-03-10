@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <title>Anastacia Fanpage</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=DM+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="logo">Anastacia Lyn Newkirk</div>
+  <nav>
+    <a onclick="loadPage('domu')">Domů</a>
+    <a onclick="loadPage('ntk26')">#NTK26</a>
+    <a onclick="loadPage('historie')">Historie</a>
+    <a onclick="loadPage('alba')">Alba & singly</a>
+    <a onclick="loadPage('hlas')">Hlas</a>
+    <a onclick="loadPage('aktuality')">Aktuality</a>
+    <a onclick="loadPage('odkaz')">Odkaz</a>
+    <a onclick="loadPage('kontakt')">Kontakt</a>
+    <a onclick="loadPage('zdroje')">Zdroje</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="overlay"></div>
+</section>
+
+<div id="content"></div>
+
+<script>
+const pages = {
+  domu: `
+    <section class="home">
+      <div class="top-info">
+        <img class="home-img" src="https://i.ytimg.com/vi/-blWQuGs590/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCw93avPHnBT9dAeyDGC58yAGUnJA" alt="Anastacia">
+        <div class="home-text">
+          <h1>Anastacia</h1>
+          <ul>
+            <li>Celým jménem Anastacia Lyn Newkirk</li>
+            <li>Narodila se 17. září 1968 v Chicagu</li>
+            <li>Na začátku kariéry se věnovala tanci</li>
+            <li>Později byla přihlášena do soutěže na MTV (1998)</li>
+            <li>Tímto započala svou kariéru</li>
+          </ul>
+        </div>
+      </div>
+      <div class="bottom-info">
+        <ul>
+          <li>Fanouškům se vryla do paměti chraplavým hlasem</li>
+          <li>Má sestru Shawnu a bratra Briana</li>
+          <li>Na začátku 90. let se objevovala na MTV</li>
+          <li>Momentálně žije v Denveru (Colorado)</li>
+          <li>Její otec opustil rodinu, když byla malá</li>
+        </ul>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/plv7skBA5LM" title="YouTube video" allowfullscreen></iframe>
+      </div>
+    </section>
+  `,
+
+  ntk26: `
+    <section class="ntk26">
+      <div class="ntk-container">
+        <div class="ntk-images">
+          <img src="https://www.yellowbreak.com/wp-content/uploads/2025/01/anastacia2.jpg" alt="Anastacia 1">
+          <img src="https://www.musictour.eu/sites/default/files/pictures/artists/dxc__yt504651.jpg" alt="Anastacia 2">
+        </div>
+        <div class="ntk-text">
+          <h1>Anastacia tour Not That Kind 2026</h1>
+          <p><b>Název turné:</b> #NTK26 (Not That Kind 25th Anniversary)</p>
+          <p><b>Důvod:</b> Oslava 25 let od vydání prvního alba</p>
+          <p><b>Období:</b> Podzim 2026</p>
+          <p><b>Počet:</b> 26 měst, USA + Evropa</p>
+          <p><b>Fyzické vydání:</b> Live CD/DVD</p>
+          <ul>
+            <li>Turné slaví výročí alba <b>Not That Kind</b></li>
+            <li>Plánované koncerty po Evropě a Austrálii</li>
+            <li>Oficiálně potvrzeno vystoupení v Brně</li>
+          </ul>
+          <h2>Setlist – Praha 28.3.2025</h2>
+          <ol>
+            <li>Stupid Little Things</li>
+            <li>Love Is Alive</li>
+            <li>Cowboys & Kisses</li>
+            <li>Best Days</li>
+            <li>Now or Never</li>
+            <li>Don't Cha Wanna</li>
+            <li>Back In Black</li>
+            <li>Rearview</li>
+            <li>Welcome To My Truth</li>
+            <li>Overdue Goodbye</li>
+            <li>Who’s Gonna Stop The Rain</li>
+            <li>I Ask Of You</li>
+            <li>Heavy on My Heart</li>
+            <li>Sick and Tired</li>
+            <li>Black Roses</li>
+            <li>Not That Kind</li>
+            <li>One Day In Your Life</li>
+            <li>Paid My Dues</li>
+            <li>Left Outside Alone</li>
+            <li>I'm Outta Love</li>
+          </ol>
+        </div>
+      </div>
+      <div class="ntk-map">
+        <iframe src="https://maps.google.com/maps?q=starez%20arena%20vodova%20brno&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="400" style="border:0;" allowfullscreen></iframe>
+      </div>
+    </section>
+  `,
+historie: `
+  <section class="historie-page">
+    <h1>Anastacia a její historie</h1>
+
+    <h2>1990–1995: První kroky v New Yorku</h2>
+    <p>
+      Anastacia žila v New Yorku, kam se přestěhovala s matkou po rozvodu rodičů.
+      Má za sebou již několik let bojů s Crohnovou nemocí – v dětství musela podstoupit operaci a znovu se učit chodit.
+      V té době tančila v newyorských klubech a živila se drobnými hereckými a tanečními pracemi.
+      Její hlas zatím nebyl znám, i když doma zpívala skvěle.
+      Přesto věřila, že jednou prorazí – i když pracovala za minimální peníze a střídala brigády.
+    </p> <div class="historie-image">
+    <img src="https://i.pinimg.com/736x/93/60/d1/9360d174fffdfd93d0c4a97a1c87d32c.jpg" alt="První Kroky">
+  </div>
+
+  <h2>1996–1999: První větší šance</h2>
+  <p>
+    Anastacia se začíná více soustředit na zpěv. Dělala vokály a demo nahrávky pro různé producenty.
+    V roce 1998 se přihlásila do televizní pěvecké soutěže <b>The Cut</b> (MTV).
+    Její „hrubý“ hlas šokoval porotu – malá hubená blond dívka s hlasem jako Tina Turner + rockový nádech.
+    I když soutěž nevyhrála, všimli si jí producenti a manažeři.
+    Ke konci 90. let už měla první nahrávky, kontakty s velkými labely a image „malé ženy s velkým hlasem“.
+    Tím začala její velká kariéra.
+  </p>
+  <div class="historie-image">
+    <img src="https://i.ytimg.com/vi/upLz7sg3u2E/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGHIgXSg8MA8=&rs=AOn4CLDgR0L3kU7WDkANRJ5GXc-bKeHwRA" alt="První Větší Šance">
+  </div>
+
+  <h2>2000–2002: Průlom</h2>
+  <p>
+    V roce 2000 vyšlo její debutové album <b>Not That Kind</b>, které ovládl singl <b>I'm Outta Love</b> a stalo se obrovským hitem v Evropě.
+    Anastacia se stala superstar, ačkoliv v USA to trvalo déle.
+    Její styl dostal název „Sprock“ (soul + pop + rock).
+    Druhý hit z tohoto alba vyšel v roce 2001 – <b>Not That Kind</b> – a následovalo turné po Evropě.
+    V letech 2001–2002 se stala jednou z nejvýraznějších zpěvaček přelomu milénia.
+    V roce 2002 vydala další úspěšné album <b>Freak of Nature</b>, které opět ovládlo Evropu.
+  </p>
+  <div class="historie-image">
+    <img src="https://i.ytimg.com/vi/DjUKxQYm0AI/maxresdefault.jpg" alt="Průlom">
+  </div>
+
+  <h2>2003–2005: Rána a comeback</h2>
+  <p>
+    V roce 2003 Anastacia dostala diagnózu rakoviny prsu. Podstoupila operaci a léčbu, po níž se vrátila ještě silnější.
+    V roce 2004 vydala album <b>Anastacia</b> (její nejslavnější), obsahující hity jako <b>Left Outside Alone</b>, <b>Sick and Tired</b> a <b>Welcome to My Truth</b>.
+    Její hlas se po léčbě zhrubnul a zesílil, stal se ještě unikátnějším.
+    V roce 2005 vydala <b>Pieces of a Dream</b>, první best-of album.
+  </p>
+  <div class="historie-image">
+    <img src="https://i.ytimg.com/vi/cAKyjylO9DQ/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgRyg9MA8=&rs=AOn4CLBHNDi23FLlvS9I_524qmjMV_aS0g" alt="Průlom">
+  </div>
+
+  <h2>2006–2010: Pauzy a změna stylu</h2>
+  <p>
+    Po mnoha letech práce Anastacia zpomalila. Dělala různé spolupráce, např. s Eros Ramazzotti – <b>I Belong to You</b>.
+    V roce 2006 měla vystoupení trvající asi 3 hodiny, v roce 2008 vydala album <b>Heavy Rotation</b>, osobnější a měkčí.
+    V roce 2010 se vrátila ke rockovějšímu stylu na turné.
+  </p>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/bfsYS3cPxR4?si=plrOYa0yEVWsA_zQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+  <h2>2011–2014: Druhá rakovina a znovuzrození</h2>
+  <p>
+    V roce 2013 Anastacia onemocněla rakovinou prsu podruhé.
+    Podstoupila těžkou léčbu a dvojitou mastektomii.
+    O rok později vydala album <b>Resurrection</b> („Znovuzrození“) s ostřejším, živějším a rockovějším zvukem.
+    Ukázala, že je bojovnice. Níže je ukázka písně <b>Staring at The Sun</b> z tohoto alba.
+  </p>
+   <iframe width="560" height="315" src="https://www.youtube.com/embed/Qptnr-bsMxU?si=h5nf7aK5Cgvl6lnr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+  <h2>2015–2019: Kariéra jede dál</h2>
+  <p>
+    V roce 2015 se její hlas stal symbolem síly a energie.
+    V roce 2017 vydala album <b>Evolution</b>, připomínající návrat ke klasickému „sprock“ stylu.
+    Pokračovala v turné, festivalových koncertech a show. V roce 2018 vystoupila například v Olomouci.
+  </p>
+  <div class="historie-image">
+    <img src="https://www.anastacia.cz/files/pct/news/2017-12-13.jpg" alt="Průlom">
+  </div>
+
+  <h2>2020–2023: Pandemie a pomalý návrat</h2>
+  <p>
+    Kvůli pandemii musela zrušit turné, připravovala nové projekty a vracela se k sobě.
+    V roce 2022 a 2023 opět koncertovala po Evropě, včetně koncertů v Praze.
+  </p>
+  <div class="historie-image">
+    <img src="https://i.ytimg.com/vi/i-u_-7vean0/maxresdefault.jpg" alt="Průlom">
+  </div>
+
+  <h2>2024–2025: Velký návrat a pořád aktivní hvězda</h2>
+  <p>
+    Pokračovala v evropských turné, vydávala reedice starších hitů, nové singly a vystupovala na velkých akcích.
+    V roce 2025 byla stále aktivní, koncertovala, cestovala a byla ve skvělé formě.
+    Po třicetileté kariéře se stala ikonou – podobně jako Tina Turner nebo Cher.
+  </p>
+  <div class="historie-image">
+    <img src="https://www.anastacia.cz/sites/default/files/2024-07/2024-07-02.jpg" alt="Průlom">
+  </div>
+
+  <h2>Proč je Anastacia tak výjimečná?</h2>
+  <p>
+    Má nezaměnitelný hlas, který zní „černošsky“, přitom je bílá Američanka.
+    Dokázala přežít dvě rakoviny, Crohnovu nemoc a obrovský tlak showbyznysu.
+    Nikdy nepřestala zpívat – i když mnohokrát mohla skončit.
+    Má jednu z nejstabilnějších fanouškovských základen v Evropě.
+  </p>
+  <div class="historie-image">
+    <img src="https://www.radiokromeriz.cz/mg_anastacia_stupid_little_things_fotoclanky_mf805.jpg" alt="Průlom">
+  </div>
+</section>
+  </section>
+`,
+
+  alba: `
+    <section class="alba-page">
+      <h1>Alba & Singly</h1>
+  <div class="albums-container">
+    <div class="album">
+      <p>Not That Kind (2000)</p>
+      <ul>
+        <li>Not That Kind</li>
+        <li>I´m Outta Love</li>
+        <li>Cowboys and Kisses</li>
+        <li>Who´s Gonna Stop The Rain</li>
+        <li>Love is Alive</li>
+        <li>I Ask of You</li>
+        <li>Wishing Well</li>
+        <li>Made for Lovin’ You </li>
+        <li>Black Roses</li>
+        <li>Yo Trippin’</li>
+        <li>One More Chance</li>
+        <li>Why’d You Lie to Me  (only for Gold)</li>
+         <img src="http://i.scdn.co/image/ab67616d0000b2734be7a78b370f3506be68abc4">
+         <div style="height: 125px;"></div> 
+ <p></p>
+      </ul>
+    </div>
+
+    <div class="album">
+     <p>Freak of Nature (2001)</p>
+      <ul>
+  <li>Freak of Nature</li>
+  <li>Paid My Dues</li>
+  <li>Overdue Goodbye</li>
+  <li>You'll Never Be Alone</li>
+  <li>One Day in Your Life</li>
+  <li>How Come the World Won't Stop</li>
+  <li>Why'd You Lie to Me</li>
+  <li>Don'tcha Wanna</li>
+  <li>Secrets</li>
+  <li>Don't Stop (Doin' It)</li>
+  <li>I Dreamed You</li>
+  <li>Overdue Goodbye (Reprise)</li>
+  <img src="https://the97.net/wp-content/uploads/2022/06/ab67616d0000b2739ea9256350a5383d6b71ee78-e1655550262587.jpeg">
+  <div style="height: 125px;"></div> 
+ <p></p>
+      </ul>
+    </div>
+
+    <div class="album">
+      <p>Anastacia (2004)</p>
+      <ul>
+      <li>Left Outside Alone</li>
+<li>Time</li>
+<li>Sick and Tired</li>
+<li>Heavy on My Heart</li>
+<li>I Do (featuring Sonny Sandoval of P.O.D.)</li>
+<li>Welcome to My Truth</li>
+<li>Pretty Little Dum Dum</li>
+<li>Sexy Single</li>
+<li>Rearview</li>
+<li>Where Do I Belong</li>
+<li>Maybe Today</li>
+ <img src="https://e.snmc.io/i/1200/s/0ea3bf6b1821a56ae361071a6a781b8e/1556201">
+ <div style="height: 125px;"></div> 
+ <p></p>
+  </ul>
+     
+    </div>
+
+    <div class="album">
+      <p>Heavy Rotation (2008)</p>
+      <ul>
+      <li>I Can Feel You</li>
+<li>The Way I See It</li>
+<li>Absolutely Positively</li>
+<li>Defeated</li>
+<li>All Fall Down</li>
+<li>Heavy Rotation</li>
+<li>Same Old Story</li>
+<li>I'll Be There</li>
+<li>Never Gonna Love Again</li>
+<li>I Choose Chaos</li>
+<li>You'll Be Fine</li>
+ <img src="http://anastacia.cz/files/pct/disco/heavyrotation.jpg">
+<div style="height: 125px;"></div> 
+ <p></p>
+
+      </ul>
+    </div>
+
+    <div class="album">
+      <p>Resurrection (2014)</p>
+      <ul>
+       <li>Staring at the Sun</li>
+<li>Lifeline</li>
+<li>Stupid Little Things</li>
+<li>I Don't Want to Be the One</li>
+<li>Evolution</li>
+<li>Pendulum</li>
+<li>Stay</li>
+<li>Dark White Girl</li>
+<li>Apology</li>
+<li>Broken Wings</li>
+  <img src="https://www.anastacia.cz/files/pct/disco/resurrection.jpg">
+  <div style="height: 125px;"></div> 
+ <p></p>
+      </ul>
+    </div>
+
+    <div class="album">
+      <p>Evolution (2017)</p>
+      <ul>
+       <li>Caught in the Middle</li>
+<li>Redlight</li>
+<li>Stamina</li>
+<li>Boxer</li>
+<li>My Everything</li>
+<li>Nobody Loves Me Better</li>
+<li>Reckless</li>
+<li>Not Coming Down</li>
+<li>Before</li>
+<li>Pain</li>
+<li>Why</li>
+<li>Boomerang</li>
+<li>Higher Livin'</li>
+   <img src="https://www.anastacia.cz/files/pct/evolution.jpg">
+   <div style="height: 125px;"></div> 
+ <p></p>
+      </ul>
+    </div>
+    
+     <div class="album">
+      <p>Our Songs (2023)</p>
+      <ul>
+   <li>Best Days</li>
+<li>Now Or Never</li>
+<li>Beautiful</li>
+<li>Still Loving You</li>
+<li>Monsoon</li>
+<li>Born To Live</li>
+<li>Cello</li>
+<li>Just You</li>
+<li>Symphony</li>
+<li>Supergirl</li>
+<li>Forever Young</li>
+<li>An Angel</li>
+   <img src="https://data.bontonland.cz/fotky/589/p-234175-full.jpg">
+   <div style="height: 125px;"></div> 
+ <p></p>
+      </ul>
+    </div>
+    
+    
+   <div class="album">
+      <p>Live in #NTK25 (2/2026)</p>
+      <ul>
+    <li>One Day in Your Life</li>
+<li>Now Or Never</li>
+<li>Staring at the Sun</li>
+<li>Paid My Dues</li>
+<li>Nobody Loves Me Better / Don'tcha Wanna</li>
+<li>Sick and Tired</li>
+<li>Overdue Goodbye</li>
+<li>Made for Lovin' You</li>
+<li>I Can Feel You</li>
+<li>Backings Medley – Vogue / This Is How We Do It / No Diggity / Everybody</li>
+<li>Heavy on My Heart</li>
+<li>You'll Never Be Alone</li>
+<li>Best Days</li>
+<li>Secrets / Welcome to My Truth</li>
+<li>How Come The World Won't Stop</li>
+<li>All Right Now</li>
+<li>Sweet Child O' Mine</li>
+<li>Boxer</li>
+<li>Stupid Little Things</li>
+<li>Left Outside Alone</li>
+<li>Not That Kind</li>
+<li>I'm Outta Love</li>
+ <img src="https://m.media-amazon.com/images/I/71bViBRBKNL._UF894,1000_QL80_.jpg">
+ <div style="height: 125px;"></div> 
+ <p></p>
+    </div>
+
+
+  <h2>Singly</h2>
+  <div class="singles-container">
+    <div class="single">
+     <p>American Night</p>
+      <img src="https://i.scdn.co/image/ab67616d0000b273cad772df5980666755eec645">
+      <div style="height: 125px;"></div> 
+ <p></p>
+     </div>
+  </div>
+      <h2>Singly</h2>
+  <div class="singles-container">
+    <div class="single">
+     <p>I'll Never Forget</p>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA1_4gXoqlXmfL8e2Cy-0GCL_gSWHZRx7Dog&s">
+      <div style="height: 125px;"></div> 
+ <p></p>
+     </div>
+  
+ <p></p>
+     </div>
+      <h2>Singly</h2>
+  <div class="singles-container">
+    <div class="single">
+     <p>What More Can I Give</p>
+      <img src="https://imgs.smoothradio.com/images/258769?width=1920&crop=4_3&signature=GcYA-XjZp-hmi1EGjdra6PuW05M=">
+      <div style="height: 125px;"></div> 
+ <p></p>
+     </div>
+  </div>
+</section>
+    </section>
+  `,
+
+  hlas:`
+<section class="voice-page">
+  <h3>Anastacia – Evoluce tygřice a jejího hlasu</h3>
+ <img src="https://sun9-11.userapi.com/e8Qho1TkjO-PiPNNNkKZtogVcRw_KgS7c5bh0w/WLKElIudcEw.jpg">
+  <h4>1999–2000 – Zrození mladé tygřice</h4>
+  <p>První veřejné průlomy, debut na scéně.</p>
+  <p>Hlas drsný, nezaměnitelný, ale ještě mladý a čerstvý.</p>
+  <p>V džungli popové scény o sobě poprvé dá hlasitě vědět.</p>
+
+  <h4>2000–2002 – První silný řev (I’m Outta Love, debutové album)</h4>
+  <p>Anastacia se stává světovým fenoménem.</p>
+  <p>Její hlas má obrovskou sílu – „mladá tygřice“ ovládá celé okolí.</p>
+
+  <h4>2003 – První těžká bouře: rakovina prsu</h4>
+  <p>Přichází zásadní moment: nemoc a léčba.</p>
+  <p>Částečná ztráta hlasové síly – sama přiznává, že se hlas změnil.</p>
+  <p>Tygřice je raněná, ale nevzdává se.</p>
+
+  <h4>2004–2010 – Návrat silnější než kdy dřív</h4>
+  <p>Hlas znovu nabírá sílu – ještě drsnější, ještě emotivnější.</p>
+  <p>Anastacia vládne jako zralá tygřice, která přežila první boj.</p>
+  <p>Vrcholné období její rock-soulové identity.</p>
+
+  <h4>2012 – První bouře: opět rakovina prsu</h4>
+  <p>V této době neztratila hlas, ale byla v období mezi dvěma diagnózami.</p>
+  <p>Hlasově byla relativně stabilní až do roku 2013.</p>
+
+  <h4>2013 – Druhá bouře: opět rakovina prsu</h4>
+  <p>Druhá diagnóza → dvojitá mastektomie.</p>
+  <p>Tělo je znovu vyčerpané, kariéra se zastavuje.</p>
+  <p>Hlas odpočívá – tygřice je znovu na hraně.</p>
+
+  <h4>2014–2018 – Období největších hlasových obratek (Resurrection era)</h4>
+  <p>Album Resurrection (2014) – i význam názvu symbolizuje návrat z popela.</p>
+  <p>Získává obrovskou hlasovou jistotu.</p>
+  <p>Fanoušky i kritiky je toto období vnímáno jako její nejmocnější hlasová fáze – jako tygřice, která řve naplno.</p>
+
+  <h4>2019–2021 – První náznaky hlasové únavy + zdravotní komplikace</h4>
+  <p>Zvyšující se únava při turné, zátěž letité kariéry.</p>
+  <p>2021 – operace krku, která má podle Anastacie pomoci stabilizovat oblast a usnadnit zpěv vysokých tónů.</p>
+  <p>Přesto je jasné, že hlas se přirozeně mění a není už takový jako v éře 2014–2018.</p>
+
+  <h4>2018–současnost – Pozvolné klesání hlasové síly (ale ne ztráta)</h4>
+  <p>Neexistuje oficiální zdroj potvrzující „pokles hlasivek“, ale je prokazatelné, že:</p>
+  <ul>
+    <li>přešla dvě velká onkologická onemocnění,</li>
+    <li>měla operaci krku,</li>
+    <li>její hlas je dnes zralejší, méně ostrý, více opatrný.</li>
+  </ul>
+  <p>Tygřice už neřve jako dřív – ale její hlas má hlubší emoce a příběh.</p>
+
+  <h4>Shrnutí evoluce tygřice</h4>
+  <ul>
+    <li>2000–2002: narození hlasového fenoménu</li>
+    <li>2003: první ztráta části hlasové síly</li>
+    <li>2004–2010: návrat a sílení</li>
+    <li>2013: druhý zdravotní zásah</li>
+    <li>2014–2018: největší vrchol hlasu</li>
+    <li>2018–současnost: pozvolné zklidnění a zralost</li>
+  </ul>
+</section>
+
+ ` ,
+
+  aktuality: `
+  <section class="aktuality-liquid-glass">
+  <h2>🎤 Anastacia v Brně 2026</h2>
+  <p>
+    Zatím byl oznámen koncert v Brně v rámci turné <strong>#NTK 2026</strong>: 
+    <strong>15. října 2026</strong> ve <strong>STAREZ Aréně Vodova</strong>, což je návaznost 
+    na její vyprodaný pražský koncert z roku 2025. Očekává se, že vzhledem k popularitě a návratům do ČR 
+    (jako nedávno v Praze) se brzy objeví další termíny a lístky. Sledujte 
+    <a href="https://www.livenation.cz" target="_blank">Live Nation</a>, 
+    <a href="https://www.ticketmaster.cz" target="_blank">Ticketmaster</a> a 
+    <a href="https://www.ticketportal.cz" target="_blank">Ticketportal</a>.
+  </p>
+  <ul>
+    <li><strong>Brno 2026:</strong> 15.10.2026, STAREZ Aréna Vodova</li>
+    <li><strong>Praha:</strong> Letos asi ne, ale je velmi pravděpodobné, že se vrátí</li>
+    <li><strong>Kde hledat informace:</strong> Live Nation CZ, Ticketmaster, Ticketportal</li>
+  </ul>
+  <p><em>Sledujte výše uvedené portály pro případné nové termíny!</em></p>
+</section>
+>`,
+
+  odkaz: `
+  <section class="odkazy">
+  <h2>🔗 Odkazy</h2>
+  <ul>
+    <li>
+      <a href="https://www.instagram.com/anastacia" target="_blank"><strong>Instagram</strong></a>
+      <span>&lt;- Oficiální Instagram zpěvačky</span>
+    </li>
+    <li>
+      <a href="https://www.instagram.com/yourfanpage" target="_blank"><strong>Instagram FanPage</strong></a>
+      <span>&lt;- FanPage na Instagramu pod mojí správou</span>
+    </li>
+    <li>
+      <a href="https://www.youtube.com/user/anastacia" target="_blank"><strong>YouTube</strong></a>
+      <span>&lt;- YouTube Channel zpěvačky</span>
+    </li>
+    <li>
+      <a href="https://open.spotify.com/artist/anastacia" target="_blank"><strong>Spotify</strong></a>
+      <span>&lt;- Anastacia Spotify Channel</span>
+    </li>
+    <li>
+      <a href="https://music.apple.com/artist/anastacia" target="_blank"><strong>Apple Music</strong></a>
+      <span>&lt;- Anastacia Apple Music Channel</span>
+    </li>
+    <li>
+      <a href="https://www.anastacia.com" target="_blank"><strong>Oficiální stránky</strong></a>
+      <span>&lt;- Oficiální stránky Anastacie</span>
+    </li>
+  </ul>
+</section>`,
+
+  kontakt: `
+  <section class="kontakt">
+  <h2>📬 Kontakt</h2>
+  <p><strong>AUTOR:</strong> Aleš Svoboda</p>
+  <p>Kontaktujte mě pro případné chyby nebo dotazy.</p>
+  <p><strong>E-mail:</strong> 
+    <a href="mailto:aldasvo@seznam.cz">aldasvo@seznam.cz</a>, 
+    <a href="mailto:aldasvo8@gmail.com">aldasvo8@gmail.com</a>, 
+    <a href="mailto:fanasclip@gmail.com">fanasclip@gmail.com</a>
+  </p>
+  <p><strong>Telefon/mobil:</strong> <a href="tel:+420720213349">+420 720 213 349</a></p>
+</section>`,
+
+  zdroje: `<section class="zdroje">
+  <h2>📚 Zdroje</h2>
+  <ul>
+    <li><a href="https://www.google.com" target="_blank">Google</a> – vyhledávání informací o koncertu a kanálech Anastacie</li>
+    <li><a href="https://www.youtube.com/user/anastacia" target="_blank">YouTube</a> – oficiální kanál Anastacie</li>
+    <li><a href="https://www.instagram.com/anastacia" target="_blank">Instagram</a> – oficiální profil zpěvačky</li>
+    <li><a href="https://www.facebook.com/anastacia" target="_blank">Facebook</a> – oficiální stránka Anastacie</li>
+    <li><a href="https://open.spotify.com/artist/anastacia" target="_blank">Spotify</a> – Spotify profil Anastacie</li>
+    <li><a href="https://music.apple.com/artist/anastacia" target="_blank">Apple Music</a> – Apple Music profil Anastacie</li>
+    <li><a href="https://www.anastacia.com" target="_blank">Oficiální stránky Anastacie</a> – hlavní web zpěvačky</li>
+    <li><a href="https://www.livenation.cz" target="_blank">Live Nation CZ</a> – informace o koncertech</li>
+    <li><a href="https://www.ticketmaster.cz" target="_blank">Ticketmaster</a> – prodej vstupenek</li>
+    <li><a href="https://www.ticketportal.cz" target="_blank">Ticketportal</a> – prodej vstupenek</li>
+  </ul>
+</section>`
+};
+
+function loadPage(page){
+  document.getElementById("content").innerHTML = pages[page] || "<p>Stránka nenalezena.</p>";
+}
+
+  
+loadPage("domu");
+</script>
+
+</body>
+</html>
